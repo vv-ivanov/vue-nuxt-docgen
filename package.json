@@ -1,0 +1,45 @@
+{
+  "name": "vue-nuxt-docgen",
+  "version": "1.0.0",
+  "description": "A simple, zero-dependency documentation generator for Vue 3 and TypeScript projects.",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "bin": {
+    "vue-nuxt-docgen": "./bin/docgen.cjs"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "build": "rollup -c",
+    "example": "cd examples && node ../bin/docgen.cjs docgen.config.js"
+  },
+  "keywords": [
+    "nuxt4",
+    "nuxt3",
+    "nuxt",
+    "vue3",
+    "vue",
+    "documentation",
+    "generator",
+    "markdown",
+    "jsdoc",
+    "typescript",
+    "docgen",
+    "vue-docgen",
+    "nuxt-docgen",
+    "auto-docs",
+    "code-as-docs"
+  ],
+  "author": "vv-ivanov",
+  "license": "ISC",
+  "devDependencies": {
+    "rollup": "^4.0.0",
+    "vitest": "^1.0.0"
+  }
+}
